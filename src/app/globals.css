@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0A0A18;
+  --surface: #10101E;
+  --border: #1E1E3A;
+  --text: #E2E8F0;
+  --muted: #555577;
+  --purple: #7C3AED;
+  --gold: #FFD700;
+  --purple-light: #A78BFA;
+  --purple-dark: #5B21B6;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0D0D1A; }
+
+@keyframes bounce {
+  from { transform: translateX(-50%) translateY(0); }
+  to   { transform: translateX(-50%) translateY(-5px); }
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 0 16px rgba(255,215,0,.5); }
+  50%      { box-shadow: 0 0 26px rgba(255,215,0,.8); }
+}
+@keyframes cpop {
+  from { opacity:0; transform:scale(.6); }
+  to   { opacity:1; transform:scale(1); }
+}
